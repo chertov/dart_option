@@ -1,0 +1,14 @@
+*
+!*/
+!/example/**/*.dart
+!/lib/**/*.dart
+!/test/**/*.dart
+
+!/pubspec.yaml
+!/pubspec.lock
+!/LICENSE
+!/README.md
+
+!/**/.gitignore
+
+.idea
